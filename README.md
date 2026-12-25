@@ -1,16 +1,22 @@
 ## Credit Risk Modeling - Python
 
-This is a credit risk model developed in Python. You can download the datasets used to generate the analysis [here](https://drive.google.com/drive/folders/1IM7wfiwvzlngdyyr-L7Dafdk7oXZZBgN?usp=sharing).
+This is a credit risk model developed in Python. The original analysis links to [external datasets](https://drive.google.com/drive/folders/1IM7wfiwvzlngdyyr-L7Dafdk7oXZZBgN?usp=sharing). The notebooks refer to local CSV inputs.
 
 Required Packages
 - python 3
 - numpy
 - scipy
-- sklearn
+- scikit-learn (imported as `sklearn`)
 - pandas
 - matplotlib
 - seaborn
-- pickle
+- `pickle` (Python standard library)
+
+## Notebooks
+
+- [Credit model](01%20-%20Credit%20Rysk/Credit-model.ipynb)
+- [Probability of default](01%20-%20Credit%20Rysk/PD-Model.ipynb)
+- [Loss given default and exposure at default](01%20-%20Credit%20Rysk/LGD_EAD.ipynb)
 
 ## About the model
 
